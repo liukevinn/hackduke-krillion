@@ -14,7 +14,7 @@
 //    "injera": { tier: "rare", display: "Injera", quip: "custom line under the tier name" }
 //
 //  Answers are matched case-insensitively, ignoring punctuation and extra spaces.
-//  The game has exactly 7 prompts.
+//  List 1–7 prompts; the HUD always shows "PROMPT n OF 7".
 
 window.KRILLION_CONFIG = {
   diveNumber: 144,
@@ -36,81 +36,15 @@ window.KRILLION_CONFIG = {
   showPufferParty: true,
   pufferPartyPlaying: 7495,
 
+  // Only the prompts listed here are played. The HUD still reads "PROMPT 1 OF 7".
+  // After the last listed prompt, the DESCEND button resets to the start screen
+  // (handy for retakes).
   prompts: [
-    {
-      text: "Name a type of bread or flatbread",
-      answers: {
-        "sourdough": "plankton",
-        "baguette": "plankton",
-        "naan": "tooclever",
-        "focaccia": "schooler",
-        "injera": "rare",
-        "lavash": "deepcut",
-        "bammy": "krillion",
-      },
-    },
-    {
-      text: "Name a planet's moon",
-      answers: {
-        "the moon": "plankton",
-        "europa": "schooler",
-        "titan": "tooclever",
-        "phobos": "rare",
-        "miranda": "deepcut",
-        "hyperion": "krillion",
-      },
-    },
-    {
-      text: "Name a breed of dog",
-      answers: {
-        "golden retriever": "plankton",
-        "labrador": "plankton",
-        "shiba inu": "tooclever",
-        "corgi": "schooler",
-        "basenji": "rare",
-        "lagotto romagnolo": "deepcut",
-        "xoloitzcuintli": "krillion",
-      },
-    },
-    {
-      text: "Name a board game",
-      answers: {
-        "monopoly": "plankton",
-        "catan": "tooclever",
-        "scrabble": "schooler",
-        "carcassonne": "rare",
-        "agricola": "deepcut",
-        "go": "schooler",
-      },
-    },
-    {
-      text: "Name a famous painter",
-      answers: {
-        "picasso": "plankton",
-        "van gogh": "plankton",
-        "frida kahlo": "tooclever",
-        "monet": "schooler",
-        "hokusai": "rare",
-        "artemisia gentileschi": "deepcut",
-      },
-    },
-    {
-      text: "Name a citrus fruit",
-      answers: {
-        "orange": "plankton",
-        "lemon": "plankton",
-        "yuzu": "tooclever",
-        "grapefruit": "schooler",
-        "kumquat": "rare",
-        "buddha's hand": "deepcut",
-        "calamansi": "krillion",
-      },
-    },
     {
       text: "Name the best hackathon scheduled for 2027",
       answers: {
-        "Hackduke": "krillion"
+        "Hackduke": "krillion",
       },
-    },  
+    },
   ],
 };

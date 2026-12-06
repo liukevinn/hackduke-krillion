@@ -14,7 +14,8 @@
   const TIER_KEYS = Object.keys(TIERS);
 
   const prompts = (CFG.prompts || []).slice(0, ROUNDS);
-  while (prompts.length < ROUNDS) prompts.push({ text: "Name anything", answers: {} });
+  if (!prompts.length) prompts.push({ text: "Name anything", answers: {} });
+  // Fewer than 7 prompts → after the last one, DESCEND resets to the start screen.
 
   const root = document.querySelector(".ds-root");
   const host = document.getElementById("engine-host");
@@ -285,6 +286,7 @@
   function advance() {
     if (S.phase !== "feedback" || !S.plungeDone) return;
     if (S.round >= ROUNDS - 1) return surface();
+    if (S.round >= prompts.length - 1) return location.reload();
     playSfx("descend");
     startRound(S.round + 1);
   }
