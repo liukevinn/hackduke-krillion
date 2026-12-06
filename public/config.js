@@ -41,6 +41,12 @@ window.KRILLION_CONFIG = {
   // (handy for retakes).
   prompts: [
     {
+      text: "What's a good way to get better at coding?",
+      answers: {
+        "hackathons": "schooler",
+      },
+    },
+    {
       text: "Name the best hackathon scheduled for 2027",
       answers: {
         "Hackduke": "krillion",
